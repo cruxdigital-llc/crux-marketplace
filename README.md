@@ -8,6 +8,7 @@ A Claude Code plugin marketplace by The Crux Digital Team.
 |--------|-------------|
 | **glados** | GLaDOS — agentic development framework with structured workflows, modules, and personas |
 | **relay-ds** | Relay DS — 8-agent Figma-to-React pipeline with pluggable design-system adapters and structured human gates |
+| **crux-agent-builder** | Crux Agent Builder — build agent workspaces where the folder structure does the orchestration (ICM), with lint, status and a stage gate |
 
 ## Installation
 
