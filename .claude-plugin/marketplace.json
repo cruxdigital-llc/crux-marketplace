@@ -17,6 +17,14 @@
         "repo": "cruxdigital-llc/ds-relay"
       },
       "description": "Relay DS — 8-agent Figma-to-React pipeline with pluggable design-system adapters and structured human gates"
+    },
+    {
+      "name": "crux-agent-builder",
+      "source": {
+        "source": "github",
+        "repo": "cruxdigital-llc/crux-agent-builder"
+      },
+      "description": "Crux Agent Builder — build agent workspaces where the folder structure does the orchestration (ICM), with lint, status and a stage gate"
     }
   ]
 }
